@@ -1,0 +1,36 @@
+{
+  "name": "the-garden-i-coded-for-you",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node tests/review.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.0",
+    "@react-three/fiber": "^9.3.0",
+    "@react-three/postprocessing": "^3.0.4",
+    "gsap": "^3.13.0",
+    "postprocessing": "^6.38.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "~0.180.0"
+  },
+  "devDependencies": {
+    "@fontsource/amiri": "^5",
+    "@fontsource/cormorant-garamond": "^5",
+    "@fontsource/great-vibes": "^5",
+    "@fontsource/jetbrains-mono": "^5",
+    "@fontsource/manrope": "^5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "~0.180.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "playwright-core": "^1.56.0",
+    "sharp": "^0.35.6",
+    "typescript": "~5.9.2",
+    "vite": "^7.2.0"
+  }
+}
